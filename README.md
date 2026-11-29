@@ -10,6 +10,18 @@
 
 这里没有复杂的堆芯模拟：放入燃料，决定结构和输出方式，然后拿走 EU。机器、倍率、耗时与回收产物都能直接在 NEI 和控制器提示中查到。
 
+## 兼容性说明（v0.1.2）
+
+本分支修复了在 **GTNH 2.9.1（GregTech 5.09.54.275）** 下启动即崩溃的问题：GT 5.09.54.275 的
+`MultiblockTooltipBuilder` 不提供 `toolTipFinisher(EnumChatFormatting, int, String...)` 这个重载，
+而 0.1.1 编译时调用了它。GT 在 `MachineTooltipsLoader` 中生成机器提示时因此抛出
+`NoSuchMethodError`；该异常被 FML 的 EventBus 吞掉，又被 log4j2 的
+`Class bytes are null for net.minecraft.item.ItemBlock` 二次崩溃掩盖，最终表现为
+`Initializing game` 阶段 `POSTINITIALIZATION → AVAILABLE` 转换失败。
+
+v0.1.2 改为先用 `addInfo(...)` 追加提示行、再调用 `toolTipFinisher(EnumChatFormatting, int)`，
+显示效果不变；版本号同步提升到 0.1.2。该写法在 GTNH 2.8.x 等仍含三参数重载的版本上同样可用。
+
 ## 主要内容
 
 ### 大型裂变反应堆
