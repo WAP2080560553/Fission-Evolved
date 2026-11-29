@@ -86,7 +86,7 @@ v0.1.2 改为先用 `addInfo(...)` 追加提示行、再调用 `toolTipFinisher(
 | 项目 | 支持情况 |
 | --- | --- |
 | Minecraft | 1.7.10 |
-| GTNH | 以 2.9.0-beta-2 为基线，面向之后的测试版与 daily |
+| GTNH | 以 2.9.1 已验证 |
 | Java | Java 25 已验证；JAR 保留 Java 17/21/25 多版本内容 |
 | 必需模组 | GregTech 5 Unofficial / GTNH 运行环境 |
 | 可选联动 | NH Utilities、Twist Space Technology、GT Not Leisure |
@@ -135,7 +135,7 @@ v0.1.2 改为先用 `addInfo(...)` 追加提示行、再调用 `toolTipFinisher(
 ### Requirements
 
 - Minecraft 1.7.10 and a GTNH / GT5U runtime.
-- GTNH 2.9.0-beta-2 is the compatibility baseline; later test and daily builds are the forward target.
+- GTNH 2.9.1 is tested.
 - Java 25 is tested. The JAR retains Java 17/21/25 multi-release content.
 - NH Utilities, TST, and GTNL are optional. GTNH-only fallback recipes keep the full progression usable without them.
 
