@@ -86,7 +86,7 @@ v0.1.2 改为先用 `addInfo(...)` 追加提示行、再调用 `toolTipFinisher(
 | 项目 | 支持情况 |
 | --- | --- |
 | Minecraft | 1.7.10 |
-| GTNH | 以 2.9.1 已验证 |
+| GTNH | 以 2.9.1 已验证 2.9.2 已验证 |
 | Java | Java 25 已验证；JAR 保留 Java 17/21/25 多版本内容 |
 | 必需模组 | GregTech 5 Unofficial / GTNH 运行环境 |
 | 可选联动 | NH Utilities、Twist Space Technology、GT Not Leisure |
