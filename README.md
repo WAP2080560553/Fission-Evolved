@@ -1,3 +1,11 @@
+<h1 align="center"><strong>⚠️ 原作者已更新</strong></h1>
+<h1 align="center"><strong>本仓库已暂停维护</strong></h1>
+<h1 align="center"><strong>仓库已归档为只读状态</strong></h1>
+
+> 🔗 请前往原作者仓库获取最新版本：<https://github.com/shenFNX/Fission-Evolved/releases>
+
+---
+
 # 裂变进化 / Fission Evolved
 
 [![Build](https://github.com/shenFNX/Fission-Evolved/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/shenFNX/Fission-Evolved/actions/workflows/build-and-test.yml)
